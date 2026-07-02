@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eCTD Initial Submission Analytics</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:#eef3f8;
+margin:30px;
+}
+
+h1{
+text-align:center;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.15);
+text-align:center;
+}
+
+.chart{
+margin-top:40px;
+background:white;
+padding:25px;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>eCTD Initial Submission Analytics Dashboard</h1>
+
+<div class="container">
+
+<div class="card">
+<h2>120</h2>
+<p>Total Applications</p>
+</div>
+
+<div class="card">
+<h2>96</h2>
+<p>Completed</p>
+</div>
+
+<div class="card">
+<h2>18</h2>
+<p>In Progress</p>
+</div>
+
+<div class="card">
+<h2>11.4</h2>
+<p>Average Publishing Days</p>
+</div>
+
+</div>
+
+<div class="chart">
+<canvas id="statusChart"></canvas>
+</div>
+
+<div class="chart">
+<canvas id="countryChart"></canvas>
+</div>
+
+<script>
+
+new Chart(document.getElementById('statusChart'),{
+
+type:'pie',
+
+data:{
+
+labels:['Completed','In Progress','Delayed'],
+
+datasets:[{
+
+data:[96,18,6]
+
+}]
+
+}
+
+});
+
+new Chart(document.getElementById('countryChart'),{
+
+type:'bar',
+
+data:{
+
+labels:['US','EU','UK','Canada','Australia'],
+
+datasets:[{
+
+label:'Applications',
+
+data:[35,28,20,18,19]
+
+}]
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
