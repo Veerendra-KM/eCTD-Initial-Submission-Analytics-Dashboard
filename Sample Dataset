@@ -1,0 +1,11 @@
+Application_ID,Product_Name,Region,Agency,Submission_Type,Submission_Date,Publishing_Start,Publishing_End,Publishing_Days,Status,Module1,Module2,Module3,Module4,Module5,Validation_Errors
+APP001,CardioX,USA,FDA,Initial,2025-01-05,2024-12-22,2025-01-03,12,Completed,Completed,Completed,Completed,Completed,Completed,1
+APP002,OncoLife,Europe,EMA,Initial,2025-01-12,2024-12-30,2025-01-10,11,Completed,Completed,Completed,Completed,Completed,Completed,0
+APP003,NeuroZen,UK,MHRA,Initial,2025-01-18,2025-01-02,2025-01-16,14,Delayed,Completed,Completed,Completed,Pending,Pending,4
+APP004,DermCare,Canada,Health Canada,Initial,2025-01-22,2025-01-08,2025-01-20,12,Completed,Completed,Completed,Completed,Completed,Completed,2
+APP005,Respira,Australia,TGA,Initial,2025-02-01,2025-01-18,2025-01-31,13,In Progress,Completed,Completed,Completed,Pending,Pending,3
+APP006,DiabeCare,USA,FDA,Initial,2025-02-07,2025-01-24,2025-02-05,12,Completed,Completed,Completed,Completed,Completed,Completed,0
+APP007,PainRelief,Europe,EMA,Initial,2025-02-15,2025-02-01,2025-02-13,12,Completed,Completed,Completed,Completed,Completed,Completed,1
+APP008,ImmunoPlus,Japan,PMDA,Initial,2025-02-21,2025-02-05,2025-02-20,15,Delayed,Completed,Completed,Pending,Pending,Pending,5
+APP009,VacciPro,Brazil,ANVISA,Initial,2025-03-02,2025-02-18,2025-02-28,10,Completed,Completed,Completed,Completed,Completed,Completed,0
+APP010,HepatoX,India,CDSCO,Initial,2025-03-10,2025-02-26,2025-03-08,10,Completed,Completed,Completed,Completed,Completed,Completed,1
